@@ -12,3 +12,5 @@ yaml_test
 import_test
 check_test
 diff_test
+config.bat
+node_modules
